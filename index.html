@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contianer">
+       
+    <form id="Registration" class="form hidden">
+        <h1>Registration Page</h1>
+        <p>Please fill out this form to register</p>
+        <label for="firstname">First Name</label>
+        <input type="text" placeholder="Firstname" required>
+        <label for="lastname">Last Name</label>
+        <input type="text"  placeholder="Lastname" required>
+
+
+        <label for="Username">Username</label>
+        <input type="text" placeholder="Username">
+        <label for="email">Email</label>
+        <input type="text" class="input" placeholder="your@email.com" required>
+        <label for="Password">Password</label>
+        <input class="active" type="password" id="pass" placeholder="Password" required>
+        <i id="icon" class="fa fa-eye-slash"></i>
+        
+        <label for="confirmpassword">Confirm password</label>
+        <input class="active" type="password" id="confirmpass" placeholder="ConfirmPassword" required>
+        <i id="icon" class="fa fa-eye-slash"></i>
+        <button id="mainBts">Register</button>
+        <p class="orsignwith">Or sign in with</p>
+        <button class="withgoogle">Sign in with Google</button>
+        <button class="withfb">Sign in with Facebook</button>
+
+       
+           
+    </form>
+    </div>
+     <script> src="index.js"</script>
+</body>
+</html>

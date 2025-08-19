@@ -1,0 +1,131 @@
+body{
+    background-image: url(registerbc.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    font-family: 'Times New Roman', Times, serif;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+
+}
+
+h1{
+    color: white;
+    font-weight: bold;
+    font-family: sans-serif;
+    margin: 0;
+    text-align: center;
+}
+
+p{
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.contianer{
+    backdrop-filter: blur(5px);
+    display: flex;
+    flex-direction:column ;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    margin-top: 80px;
+    width: 450px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.641);
+}
+
+.form label{
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: 10px;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+}
+
+.form input{
+    padding: 10px;
+    width: 410px;
+    border: none;
+    border-radius: 12px;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 15px;
+    backdrop-filter: blur(5px);
+    background-color: rgba(255, 255, 255, 0.556);
+    box-shadow: 0px 3px 3px rgba(0, 0, 0, 0.542);
+}
+
+#mainBts{
+    color: white;
+    border: none;
+    border-radius: 12px;
+    background-color: rgba(0, 195, 225, 0.527);
+    box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.542);
+    padding: 10px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+#mainBts:hover{
+    background-color: hsla(194, 100%, 60%, 0.527);
+    cursor: pointer;
+    scale: 1.02;
+}
+
+.orsignwith{
+    color: #ffffff;
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    text-align: center;
+}
+
+.form button{
+    padding: 10px;
+    border: none;
+    color: #ffffff;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.withgoogle{
+    background-color: rgba(181, 0, 0, 0.805);
+    box-shadow: 0px 2px 2px rgba(0,0,0, 0.542);
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.withgoogle:hover{
+    background-color: hsla(0, 100%, 40%, 0.805);
+    cursor: pointer;
+    scale: 1.02;
+}
+
+.withfb{
+    background-color: rgba(0, 97, 181, 0.805);
+    box-shadow: 0px 2px 2px rgba(0,0,0, 0.542);
+    padding: 10px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+.withfb:hover{
+    background-color: hsla(208, 100%, 40%, 0.805);
+    cursor: pointer;
+    scale: 1.02;
+}
+
+
+
